@@ -1,0 +1,143 @@
+:root {
+  --vino: #4a0413;
+  --vino-hover: #700920;
+  --blanco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--vino);
+  color: var(--blanco);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.top-bar {
+  background-color: var(--vino);
+  padding: 18px 16px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  letter-spacing: 3px;
+  color: var(--blanco);
+}
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px 56px;
+  text-align: center;
+}
+
+.video-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(74, 4, 19, 0.42), rgba(30, 2, 8, 0.72));
+  z-index: 1;
+}
+
+.profile-stack,
+.links {
+  position: relative;
+  z-index: 2;
+}
+
+.first-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 11vw, 5.2rem);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--blanco);
+  text-shadow: 0 6px 24px #4a0413;
+  z-index: 1;
+}
+
+.avatar {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+  margin-top: -22px;
+  z-index: 2;
+}
+
+.links {
+  width: 100%;
+  max-width: 150px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.btn {
+  display: block;
+  text-decoration: none;
+  color: var(--blanco);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+  background: rgba(74, 4, 19, 0.52);
+  transition: all 0.25s ease;
+}
+
+.btn:hover {
+  background: var(--blanco);
+  color: var(--vino);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+.disclaimer {
+  background-color: var(--vino);
+  padding: 32px 24px 40px;
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.disclaimer h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 12px;
+  color: var(--blanco);
+}
+
+.disclaimer p {
+  max-width: 540px;
+  margin: 0 auto;
+  font-size: 0.82rem;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+}
